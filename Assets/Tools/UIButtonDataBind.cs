@@ -5,43 +5,24 @@ using UnityEngine.UI;
 
 namespace AxGrid.Tools.Binders{
 	
-	/// <summary>
-	/// Бинд кнопки в модель
-	/// </summary>
+	
 	[RequireComponent(typeof(Button))]
 	public class UIButtonDataBind : Binder
 	{
 		private Button button;
-		/// <summary>
-		/// Имя кнопки (если пустое берется из имени объекта)
-		/// </summary>
+		
 		public string buttonName = "";
 
 		public string enableField = "";
-
-		/// <summary>
-		/// Включена по умолчанию
-		/// </summary>
+		
 		public bool defaultEnable = true;
-
-		/// <summary>
-		/// Поле из модели где взять настройку клавиатуры
-		/// </summary>
+		
 		public string keyField = "";
 		
-		/// <summary>
-		/// Кнопка клавиатуры (заполнится из модели если там есть)
-		/// </summary>
 		public string key = "";
 
-		/// <summary>
-		/// Срабатывать на нажатие
-		/// </summary>
 		public bool onKeyPress = false;
 
-		/// <summary>
-		/// Отправляет события во вспомогательную UI fsm
-		/// </summary>
 		public bool isFsmUI = false;
 		
 		private bool down = false;
